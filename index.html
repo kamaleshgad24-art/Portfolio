@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Colorful Music Player</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff512f,#14cc42,#24c6dc,#514a9d);
+    background-size:300% 300%;
+}
+
+.player{
+    width:360px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(25px);
+    border-radius:24px;
+    padding:18px;
+    color:#fff;
+    box-shadow:0 30px 60px rgba(0,0,0,0.4);
+}
+
+/* Top Bar */
+.top-bar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:12px;
+}
+
+.top-bar button{
+    background:none;
+    border:none;
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+}
+
+.top-bar h3{
+    font-size:15px;
+    font-weight:500;
+    opacity:0.9;
+}
+
+/* Album */
+.album img{
+    width:100%;
+    height:240px;
+    border-radius:18px;
+    object-fit:cover;
+    box-shadow:0 15px 30px rgba(0,0,0,0.4);
+}
+
+/* Info */
+.info{
+    text-align:center;
+    margin:14px 0;
+}
+
+.info h2{
+    font-size:20px;
+}
+
+.info p{
+    font-size:13px;
+    opacity:0.8;
+}
+
+/* Progress */
+.progress{
+    height:6px;
+    background:rgba(255,255,255,0.3);
+    border-radius:6px;
+    overflow:hidden;
+}
+
+.progress span{
+    display:block;
+    width:60%;
+    height:100%;
+    background:linear-gradient(90deg,#1db954,#00f2fe);
+}
+
+/* Time */
+.time{
+    display:flex;
+    justify-content:space-between;
+    font-size:11px;
+    margin-top:6px;
+    opacity:0.8;
+}
+
+/* Controls */
+.controls{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin:20px 30px;
+}
+
+.controls button{
+    background:none;
+    border:none;
+    color:white;
+    font-size:22px;
+}
+
+.play{
+    background:linear-gradient(135deg,#1db954,#00f2fe);
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:28px;
+    color:#000;
+}
+
+/* Extra buttons */
+.extra{
+    display:flex;
+    justify-content:space-around;
+    margin-bottom:15px;
+    font-size:18px;
+}
+
+.extra span{
+    cursor:pointer;
+    opacity:0.85;
+}
+
+/* Playlist */
+.playlist{
+    border-top:1px solid rgba(255,255,255,0.2);
+    padding-top:10px;
+}
+
+.track{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:8px;
+    border-radius:12px;
+}
+
+.track img{
+    width:45px;
+    height:45px;
+    border-radius:8px;
+}
+
+.track:hover{
+    background:rgba(255,255,255,0.15);
+}
+
+.track h4{
+    font-size:14px;
+}
+
+.track p{
+    font-size:11px;
+    opacity:0.7;
+}
+</style>
+</head>
+
+<body>
+
+<div class="player">
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <button>☰</button>
+        <h3>Now Playing</h3>
+        <button>⚙</button>
+    </div>
+
+    <!-- Album -->
+    <div class="album">
+        <img src="https://images.unsplash.com/photo-1519999482648-25049ddd37b1">
+    </div>
+
+    <!-- Song Info -->
+    <div class="info">
+        <h2>Midnight Drive</h2>
+        <p>Synthwave Dreams</p>
+    </div>
+
+    <!-- Progress -->
+    <div class="progress">
+        <span></span>
+    </div>
+
+    <div class="time">
+        <span>1:32</span>
+        <span>3:45</span>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+        <button>⏮</button>
+        <div class="play">▶</div>
+        <button>⏭</button>
+    </div>
+
+    <!-- Extra buttons -->
+    <div class="extra">
+        <span>❤️</span>
+        <span>🔁</span>
+        <span>📥</span>
+        <span>🔀</span>
+    </div>
+
+    <!-- Playlist -->
+    <div class="playlist">
+        <div class="track">
+            <img src="https://images.unsplash.com/photo-1507874457470-272b3c8d8ee2">
+            <div>
+                <h4>After Hours</h4>
+                <p>The Weeknd</p>
+            </div>
+        </div>
+
+        <div class="track">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f">
+            <div>
+                <h4>Levitating</h4>
+                <p>Dua Lipa</p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
